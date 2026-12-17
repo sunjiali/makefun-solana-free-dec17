@@ -1,5 +1,10 @@
 # Harborlight — Solana 1H Bars Sprint
 
+[![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/sunjiali/makefun-solana-free-dec17/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/sunjiali/makefun-solana-free-dec17/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+
+
 Entry for the make.fun competition
 `u-tidy-panda-57-1115-free-solana-e325f39e` ("Free Solana Hourly Bars
 Sprint: 72h Net PnL, Top 10 Paid"): a deterministic, long-only bot for the
